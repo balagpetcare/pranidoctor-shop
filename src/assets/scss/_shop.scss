@@ -1,0 +1,124 @@
+//
+// _shop.scss — PraniDoctor shop additions on top of the vendored Larkon theme.
+// Larkon's own files are left untouched; everything shop-specific lives here.
+//
+
+// Bengali mode: Larkon's Play font is Latin-only, so Bengali text is set in the bundled
+// Noto Sans Bengali with a taller line box (Bengali matras clip at Larkon's default 1.5).
+html[lang="bn"] {
+    body,
+    .btn,
+    .form-control,
+    .form-select,
+    .dropdown-menu,
+    .nav-text,
+    .menu-title,
+    .card-title,
+    h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-pd-bn), "Play", sans-serif;
+    }
+
+    body {
+        line-height: 1.65;
+    }
+
+    .topbar .topbar-button.pe-none {
+        text-transform: none !important;
+        letter-spacing: 0;
+    }
+}
+
+// Language switch in the top bar
+.topbar-lang {
+    .lang-code {
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+    }
+}
+
+// Long Bengali / drug names must wrap inside table cells instead of stretching the table
+.table-wrap-cell {
+    white-space: normal;
+    word-break: break-word;
+    min-width: 8rem;
+}
+
+
+// Both sidebar controls stay available in every mode (same as the web admin):
+// hamburger in the top bar, pin button (») next to the logo.
+html[data-menu-size="default"] .main-nav .button-sm-hover {
+    display: block;
+
+    .button-sm-hover-icon {
+        transform: none;
+    }
+}
+
+html[data-menu-size="sm-hover"] .button-toggle-menu,
+html[data-menu-size="sm-hover-active"] .button-toggle-menu {
+    display: inline-flex;
+}
+
+
+// Brand logo: left aligned in the sidebar; the dark-green wordmark sits on a white plate on a dark sidebar.
+.main-nav .logo-box {
+    text-align: left;
+
+    .pd-logo-link {
+        display: inline-flex;
+        align-items: center;
+        vertical-align: middle;
+        border-radius: 0.6rem;
+        line-height: 0;
+    }
+
+    .logo-lg {
+        width: 10.5rem;
+        height: auto;
+        max-height: 3.5rem;
+        object-fit: contain;
+    }
+
+    .logo-sm {
+        width: auto;
+        height: 2.75rem;
+    }
+}
+
+html[data-menu-color="dark"] .main-nav .logo-box .pd-logo-link,
+html[data-bs-theme="dark"] .main-nav .logo-box .pd-logo-link {
+    background: #fff;
+    padding: 0.25rem 0.5rem;
+}
+
+html[data-menu-size="condensed"] .main-nav .logo-box,
+html[data-menu-size="sm-hover"] .main-nav:not(:hover) .logo-box {
+    text-align: center;
+}
+
+// Collapsed sidebar: emblem centred in a fixed square plate, never squeezed.
+.main-nav .logo-box .logo-sm {
+    flex: none;
+    max-width: none;
+    width: auto;
+    height: 2.25rem;
+}
+
+html[data-menu-size="condensed"] .main-nav .logo-box,
+html[data-menu-size="sm-hover"] .main-nav:not(:hover) .logo-box {
+    padding: 0;
+    text-align: center;
+
+    .pd-logo-link {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        width: 3rem;
+        height: 3rem;
+        padding: 0;
+        background: #fff;
+        border-radius: 0.75rem;
+        vertical-align: middle;
+    }
+}

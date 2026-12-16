@@ -1,0 +1,62 @@
+//
+// app.scss — Larkon theme (verbatim structure from Larkon-Nextjs v2.0.2), trimmed to the
+// parts the shop admin uses. Bootstrap 5.3 source is vendored under ./bootstrap.
+//
+
+// Core files
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/mixins";
+
+@import "config/variables";
+@import "config/variables-dark";
+
+@import "config/variables-custom";
+
+@import "bootstrap/scss/bootstrap";
+
+@import "config/theme-mode";
+
+// Structure
+@import "structure/topbar";
+@import "structure/vertical";
+@import "structure/page-title";
+@import "structure/footer";
+
+// Bootstrap
+@import "components/accordion";
+@import "components/alerts";
+@import "components/avatar";
+@import "components/backgrounds";
+@import "components/badge";
+@import "components/breadcrumb";
+@import "components/buttons";
+@import "components/card";
+@import "components/dropdown";
+@import "components/forms";
+@import "components/helper";
+@import "components/list-group";
+@import "components/modal";
+@import "components/nav";
+@import "components/pagination";
+@import "components/popover";
+@import "components/print";
+@import "components/progress";
+@import "components/reboot";
+@import "components/switch";
+@import "components/tables";
+@import "components/type";
+@import "components/tooltip";
+@import "components/widgets";
+
+// Plugin
+@import "plugins/simplebar";
+@import "plugins/sweetalert";
+@import "plugins/toastify";
+
+// Pages
+@import "pages/authentication";
+@import "pages/custom-react";
+
+// Shop additions (kept out of the vendored Larkon files)
+@import "shop";
