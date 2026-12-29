@@ -98,3 +98,83 @@ p.no-span {
           left: 1.5%;
      }
 }
+
+// Shop admin sign-in, kept in step with the main admin's sign-in page.
+.auth-form-col {
+     position: relative;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding-block: 4.5rem 2rem;
+}
+
+.auth-form {
+     width: 100%;
+     max-width: 28rem;
+}
+
+.auth-brand {
+     display: block;
+     width: 11rem;
+     height: auto;
+}
+
+// The wordmark is dark green, so on dark it sits on a white plate.
+html[data-bs-theme="dark"] .auth-brand {
+     padding: .375rem .625rem;
+     border-radius: $border-radius;
+     background: #fff;
+}
+
+.auth-cover {
+     object-fit: cover;
+     object-position: 51% 50%;
+}
+
+.auth-lang {
+     position: absolute;
+     top: .5rem;
+     right: 1.25rem;
+     display: flex;
+     gap: .25rem;
+     padding: .25rem;
+     border-radius: $border-radius;
+     background: $card-bg;
+     box-shadow: $box-shadow;
+
+     button {
+          padding: .25rem .75rem;
+          border: 0;
+          border-radius: $border-radius-sm;
+          background: transparent;
+          color: inherit;
+
+          &[aria-pressed="true"] {
+               background: rgba($primary, .15);
+               color: var(--#{$prefix}heading-color);
+               font-weight: 600;
+          }
+     }
+}
+
+.auth-eye {
+     position: absolute;
+     inset-block: 0;
+     right: .375rem;
+     display: grid;
+     place-items: center;
+     width: 2.5rem;
+     border: 0;
+     background: transparent;
+     color: inherit;
+
+     &:hover {
+          color: $primary;
+     }
+}
+
+.auth-lang button:focus-visible,
+.auth-eye:focus-visible {
+     outline: 2px solid $primary;
+     outline-offset: 2px;
+}

@@ -98,6 +98,12 @@ export const en = {
   "login.busy": "Please wait...",
   "login.failed": "Could not sign in, please try again",
   "login.note": "Use the same account as the main Prani Doctor admin.",
+  "login.shop": "Shop Admin",
+  "login.reset": "Reset password",
+  "login.showPassword": "Show password",
+  "login.hidePassword": "Hide password",
+  "login.remember": "Remember me",
+  "login.rememberHint": "Only your email or phone is remembered, never the password.",
 
   // Medicines list
   "med.title": "Medicines",
@@ -508,6 +514,12 @@ export const bn: Record<MessageKey, string> = {
   "login.busy": "অপেক্ষা করুন...",
   "login.failed": "লগইন করা যায়নি, আবার চেষ্টা করুন",
   "login.note": "মূল প্রাণী ডাক্তার অ্যাডমিনের একই অ্যাকাউন্ট ব্যবহার করুন।",
+  "login.shop": "শপ অ্যাডমিন",
+  "login.reset": "পাসওয়ার্ড রিসেট",
+  "login.showPassword": "পাসওয়ার্ড দেখান",
+  "login.hidePassword": "পাসওয়ার্ড লুকান",
+  "login.remember": "আমাকে মনে রাখুন",
+  "login.rememberHint": "শুধু ইমেইল বা ফোন মনে রাখা হয়, পাসওয়ার্ড নয়।",
 
   "med.title": "মেডিসিন",
   "med.lead": "সব ব্র্যান্ড, ভ্যারিয়েন্ট ও দাম। জেনেরিকভিত্তিক সতর্কতা দেখা এবং উইথড্রল পিরিয়ড ও নোট বসানো যায় বিস্তারিত পাতা থেকে।",

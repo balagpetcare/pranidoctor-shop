@@ -38,3 +38,9 @@ cookies.txt
 .tmp-cookies.txt
 
 .npm-cache/
+
+# local snapshots and generated evidence
+_to_delete/
+*.bak
+*.log
+tsconfig.tsbuildinfo
